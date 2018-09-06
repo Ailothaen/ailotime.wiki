@@ -63,9 +63,9 @@ Exception: obviously, `LOCATION` can not be a `TIMEZONE` here!
 `a!sundetails India` displays detailed sun info about New Delhi (capital of India).  
 `a!sundetails Lima` displays detailed sun info about Lima.
 
-# credits
+# help
 
 Self-explanatory, I guess...
 
 ## Syntax
-`a!credits`.
+`a!help`.
